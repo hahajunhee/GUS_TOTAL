@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
+
+# Excel 산출물/임시
+mergefile.xlsx
+~$*.xlsx
+~$*.xlsm
